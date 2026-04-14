@@ -17,16 +17,16 @@
         </p>
       </section>
 
-      <form class="contact-form">
-        <label for="name">Name</label>
+      <form class="contact-form"> <!-- form groups fields that can be submitted together. -->
+        <label for="name">Name</label> <!-- for connects the label to the input with the same id. -->
         <input id="name" name="name" type="text" placeholder="Enter your name" />
 
         <label for="email">Email</label>
-        <input id="email" name="email" type="email" placeholder="you@example.com" />
+        <input id="email" name="email" type="email" placeholder="you@example.com" /> <!-- type="email" helps with email validation and mobile keyboards. -->
 
         <label for="topic">Favorite topic</label>
-        <select id="topic" name="topic">
-          <option>HTML structure</option>
+        <select id="topic" name="topic"> <!-- select creates a dropdown with predefined choices. -->
+          <option>HTML structure</option> <!-- option is one selectable item inside the dropdown. -->
           <option>CSS layouts</option>
           <option>Responsive design</option>
         </select>
@@ -37,9 +37,9 @@
           name="message"
           rows="5"
           placeholder="Tell us your study plan."
-        ></textarea>
+        ></textarea> <!-- textarea is used for longer multi-line text. -->
 
-        <button type="submit">Send Message</button>
+        <button type="submit">Send Message</button> <!-- submit sends the form when clicked. -->
       </form>
     </main>
   </body>

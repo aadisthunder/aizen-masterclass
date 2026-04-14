@@ -1,0 +1,5 @@
+[
+  { "id": 1, "name": "Kyoka Keyboard", "price": 129, "description": "Compact keyboard for focused coding." },
+  { "id": 2, "name": "Soul Monitor", "price": 259, "description": "Sharp display for layouts and dashboards." },
+  { "id": 3, "name": "Plan Headset", "price": 89, "description": "Lightweight headset for long study sessions." }
+]

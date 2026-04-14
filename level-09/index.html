@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Level 09 | Counter and Tip Calculator</title>
+    <link rel="stylesheet" href="./css/style.css" />
+    <script src="./js/main.js" defer></script>
+  </head>
+  <body>
+    <main class="page-shell">
+      <section class="panel">
+        <p class="eyebrow">Level 09 · JavaScript Basics</p>
+        <h1>Counter Control Room</h1>
+        <p>Practice variables, functions, conditionals, and click events.</p>
+
+        <div class="counter-box">
+          <p class="label">Current Count</p>
+          <h2 id="count-value">0</h2>
+          <div class="button-row">
+            <button id="decrease-btn" type="button">-1</button>
+            <button id="reset-btn" type="button">Reset</button>
+            <button id="increase-btn" type="button">+1</button>
+          </div>
+          <p id="count-message" class="helper-text">The count is balanced.</p>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h2>Tip Calculator</h2>
+        <p>Use number inputs, form values, and simple math.</p>
+
+        <div class="field-grid">
+          <label for="bill-input">Bill Amount</label>
+          <input id="bill-input" type="number" min="0" placeholder="120" />
+
+          <label for="tip-input">Tip Percentage</label>
+          <input id="tip-input" type="number" min="0" placeholder="15" />
+        </div>
+
+        <button id="calculate-btn" type="button">Calculate Tip</button>
+
+        <div class="result-box">
+          <p>Tip Amount: <strong id="tip-amount">$0.00</strong></p>
+          <p>Total Amount: <strong id="total-amount">$0.00</strong></p>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

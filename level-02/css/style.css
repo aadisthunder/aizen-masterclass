@@ -31,7 +31,7 @@ nav a {
 }
 
 .profile-layout {
-  width: min(100%, 980px);
+  width: min(100%, 980px); /* Keeps the layout responsive without getting too wide. */
   margin: 0 auto;
   padding: 24px;
 }
@@ -75,14 +75,14 @@ button {
 }
 
 .details-card {
-  background: var(--surface-alt);
+  background: var(--surface-alt); /* Uses a second surface color to separate supporting content. */
 }
 
 .details-card img {
   width: 180px;
   height: 180px;
   object-fit: cover;
-  border-radius: 50%;
+  border-radius: 50%; /* 50% turns a square image into a circle. */
   display: block;
   margin-bottom: 16px;
 }
@@ -95,4 +95,3 @@ button {
 .text-link {
   color: var(--accent);
 }
-

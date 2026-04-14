@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Level 12 | Weather Dashboard</title>
+    <link rel="stylesheet" href="./css/style.css" />
+    <script src="./js/api.js" defer></script>
+    <script src="./js/main.js" defer></script>
+  </head>
+  <body>
+    <main class="page-shell">
+      <section class="panel">
+        <p class="eyebrow">Level 12 · Async JavaScript</p>
+        <h1>Kyoka Weather</h1>
+        <p>Practice async functions, fetch, loading states, and try/catch.</p>
+
+        <form id="weather-form" class="toolbar">
+          <input id="city-input" type="text" placeholder="Enter a city" value="Tokyo" />
+          <button type="submit">Get Weather</button>
+        </form>
+
+        <p id="status-text" class="status-text">Search for a city to load weather data.</p>
+
+        <section id="weather-card" class="weather-card" hidden>
+          <h2 id="weather-city"></h2>
+          <p id="weather-temp" class="temperature"></p>
+          <p id="weather-wind"></p>
+          <p id="weather-time"></p>
+        </section>
+      </section>
+    </main>
+  </body>
+</html>

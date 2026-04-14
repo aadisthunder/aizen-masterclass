@@ -1,0 +1,8 @@
+@media (max-width: 900px) {
+  .app-shell,
+  .stats-grid,
+  .content-grid,
+  .topbar {
+    grid-template-columns: 1fr;
+  }
+}

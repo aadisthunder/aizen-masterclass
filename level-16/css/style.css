@@ -1,0 +1,139 @@
+:root {
+  --bg: #f2f4f6;
+  --surface: #ffffff;
+  --surface-strong: #17222a;
+  --text: #182129;
+  --muted: #687784;
+  --accent: #2f6f97;
+  --border: #d6dee5;
+}
+
+body.dark {
+  --bg: #101821;
+  --surface: #16212a;
+  --surface-strong: #0d141b;
+  --text: #eef4f8;
+  --muted: #98aab8;
+  --accent: #6fb3dd;
+  --border: #233442;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: "Segoe UI", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+.dashboard {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  min-height: 100vh;
+}
+
+.sidebar {
+  padding: 24px;
+  background: var(--surface-strong);
+  color: #eef4f8;
+}
+
+.sidebar a {
+  display: block;
+  margin-top: 12px;
+  color: inherit;
+  text-decoration: none;
+  opacity: 0.8;
+}
+
+.sidebar a.active {
+  opacity: 1;
+  font-weight: 700;
+}
+
+.main-panel {
+  padding: 24px;
+}
+
+.topbar,
+.stats-grid,
+.content-grid {
+  display: grid;
+  gap: 20px;
+}
+
+.topbar {
+  grid-template-columns: 1fr auto;
+  align-items: center;
+}
+
+.eyebrow {
+  margin: 0 0 10px;
+  color: var(--accent);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-size: 0.84rem;
+  font-weight: 700;
+}
+
+.stats-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin: 24px 0;
+}
+
+.content-grid {
+  grid-template-columns: 1.4fr 1fr;
+}
+
+.panel,
+.stat-card {
+  padding: 24px;
+  border: 1px solid var(--border);
+  border-radius: 22px;
+  background: var(--surface);
+}
+
+.stat-card p {
+  font-size: 2rem;
+  font-weight: 800;
+}
+
+.chart {
+  display: flex;
+  align-items: end;
+  gap: 14px;
+  height: 220px;
+}
+
+.chart span {
+  flex: 1;
+  border-radius: 16px 16px 0 0;
+  background: linear-gradient(180deg, #7dc2eb, var(--accent));
+}
+
+.activity-list {
+  padding-left: 20px;
+  color: var(--muted);
+}
+
+button {
+  padding: 12px 16px;
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+@media (max-width: 860px) {
+  .dashboard,
+  .stats-grid,
+  .content-grid,
+  .topbar {
+    grid-template-columns: 1fr;
+  }
+}

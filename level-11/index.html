@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Level 11 | Notes App</title>
+    <link rel="stylesheet" href="./css/style.css" />
+    <script src="./js/modules/storage.js" defer></script>
+    <script src="./js/modules/state.js" defer></script>
+    <script src="./js/main.js" defer></script>
+  </head>
+  <body>
+    <main class="page-shell">
+      <section class="panel">
+        <p class="eyebrow">Level 11 · Notes App</p>
+        <h1>Captain Notes</h1>
+        <p>Practice CRUD UI, filtering, and cleaner state-driven rendering.</p>
+
+        <form id="note-form" class="note-form">
+          <input id="note-title" type="text" placeholder="Note title" />
+          <textarea id="note-body" rows="4" placeholder="Write a short note"></textarea>
+          <button type="submit">Save Note</button>
+        </form>
+
+        <div class="toolbar">
+          <input id="search-input" type="search" placeholder="Search notes" />
+          <select id="filter-select">
+            <option value="all">All Notes</option>
+            <option value="short">Short Notes</option>
+            <option value="long">Long Notes</option>
+          </select>
+        </div>
+
+        <section id="notes-grid" class="notes-grid"></section>
+      </section>
+    </main>
+  </body>
+</html>

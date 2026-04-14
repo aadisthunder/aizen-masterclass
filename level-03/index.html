@@ -7,7 +7,7 @@
     <link rel="stylesheet" href="./css/style.css" />
   </head>
   <body>
-    <header class="hero">
+    <header class="hero"> <!-- header introduces the page topic before the main content. -->
       <p class="eyebrow">Level 03 · Layout and Tables</p>
       <h1>Moon Lantern Kitchen</h1>
       <p>A simple menu page for practicing sections, cards, and table styling.</p>
@@ -16,7 +16,7 @@
     <main class="menu-layout">
       <section class="card">
         <h2>Chef's Picks</h2>
-        <div class="menu-item">
+        <div class="menu-item"> <!-- div is still useful for simple grouped blocks inside a section. -->
           <h3>Fire Bowl Ramen</h3>
           <p>Rich broth, soft egg, and roasted mushrooms.</p>
         </div>
@@ -32,17 +32,17 @@
 
       <section class="card">
         <h2>Menu Table</h2>
-        <table>
-          <thead>
-            <tr>
-              <th>Dish</th>
+        <table> <!-- table is used for real row-and-column data. -->
+          <thead> <!-- thead holds the header row of the table. -->
+            <tr> <!-- tr means one table row. -->
+              <th>Dish</th> <!-- th is a heading cell, usually for labels. -->
               <th>Type</th>
               <th>Price</th>
             </tr>
           </thead>
-          <tbody>
+          <tbody> <!-- tbody contains the main table data rows. -->
             <tr>
-              <td>Fire Bowl Ramen</td>
+              <td>Fire Bowl Ramen</td> <!-- td is a normal table data cell. -->
               <td>Main</td>
               <td>$14</td>
             </tr>

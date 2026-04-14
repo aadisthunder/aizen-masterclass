@@ -37,8 +37,8 @@ body {
 }
 
 .menu-layout {
-  display: grid;
-  gap: 20px;
+  display: grid; /* Grid is useful for stacking and spacing content sections cleanly. */
+  gap: 20px; /* gap adds space between grid items without extra margins. */
 }
 
 .card {
@@ -50,11 +50,11 @@ body {
 
 .menu-item {
   padding: 16px 0;
-  border-bottom: 1px solid var(--border);
+  border-bottom: 1px solid var(--border); /* Adds a divider between menu items. */
 }
 
 .menu-item:last-child {
-  border-bottom: none;
+  border-bottom: none; /* Removes the last divider for a cleaner finish. */
 }
 
 .menu-item h3 {
@@ -68,17 +68,16 @@ body {
 
 table {
   width: 100%;
-  border-collapse: collapse;
+  border-collapse: collapse; /* Merges cell borders into a single clean table border model. */
 }
 
 th,
 td {
   padding: 12px;
   border-bottom: 1px solid var(--border);
-  text-align: left;
+  text-align: left; /* Aligns text consistently instead of default centering in some tables. */
 }
 
 th {
   background: #f8ecdf;
 }
-

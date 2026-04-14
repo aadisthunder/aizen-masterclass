@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Level 16 | Admin Dashboard</title>
+    <link rel="stylesheet" href="./css/style.css" />
+    <script src="./js/main.js" defer></script>
+  </head>
+  <body>
+    <div class="dashboard">
+      <aside class="sidebar">
+        <h1>Plan Desk</h1>
+        <nav>
+          <a href="#" class="active">Overview</a>
+          <a href="#">Reports</a>
+          <a href="#">Tasks</a>
+          <a href="#">Settings</a>
+        </nav>
+      </aside>
+
+      <main class="main-panel">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">Level 16 · Dashboard UI</p>
+            <h2>Frontend Operations Overview</h2>
+          </div>
+          <button id="theme-btn" type="button">Toggle Theme</button>
+        </header>
+
+        <section class="stats-grid">
+          <article class="stat-card"><h3>Layouts Reviewed</h3><p>18</p></article>
+          <article class="stat-card"><h3>Open Tasks</h3><p>7</p></article>
+          <article class="stat-card"><h3>Deploy Health</h3><p>Stable</p></article>
+        </section>
+
+        <section class="content-grid">
+          <article class="panel chart-panel">
+            <h3>Weekly Progress</h3>
+            <div class="chart">
+              <span style="height: 42%"></span>
+              <span style="height: 70%"></span>
+              <span style="height: 58%"></span>
+              <span style="height: 84%"></span>
+              <span style="height: 91%"></span>
+            </div>
+          </article>
+
+          <article class="panel">
+            <h3>Latest Notes</h3>
+            <ul class="activity-list">
+              <li>Refined spacing system for landing page</li>
+              <li>Reviewed card hierarchy in dashboard mockup</li>
+              <li>Validation bug was, sadly, not an illusion</li>
+            </ul>
+          </article>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>

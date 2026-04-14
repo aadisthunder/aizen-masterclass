@@ -1,0 +1,107 @@
+:root {
+  --bg: #eef0ed;
+  --surface: #ffffff;
+  --surface-soft: #f4f7f2;
+  --text: #17201b;
+  --muted: #627066;
+  --accent: #3b6f5e;
+  --border: #d5ddd5;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(180deg, #f4f7f2, #e1e8de);
+  color: var(--text);
+}
+
+.page-shell {
+  width: min(100%, 1100px);
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.panel {
+  padding: 28px;
+  border: 1px solid var(--border);
+  border-radius: 24px;
+  background: var(--surface);
+}
+
+.eyebrow {
+  margin: 0 0 10px;
+  color: var(--accent);
+  font-size: 0.84rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.note-form,
+.toolbar,
+.notes-grid {
+  display: grid;
+  gap: 14px;
+}
+
+.note-form,
+.toolbar {
+  margin: 18px 0;
+}
+
+.toolbar {
+  grid-template-columns: 1fr 220px;
+}
+
+input,
+textarea,
+select,
+button {
+  padding: 14px 16px;
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  font: inherit;
+}
+
+button {
+  background: var(--accent);
+  color: #fff;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.notes-grid {
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.note-card {
+  padding: 18px;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  background: var(--surface-soft);
+}
+
+.note-card p {
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.note-meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: center;
+}
+
+.note-meta button {
+  padding: 8px 10px;
+}
+
+@media (max-width: 700px) {
+  .toolbar {
+    grid-template-columns: 1fr;
+  }
+}

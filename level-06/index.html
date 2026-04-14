@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Level 06 | Blog Homepage</title>
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="brand">
+        <p class="eyebrow">Level 06 · Blog Homepage</p>
+        <h1>Aizen Notes</h1>
+      </div>
+      <nav class="site-nav">
+        <a href="#featured">Featured</a>
+        <a href="#latest">Latest</a>
+        <a href="#topics">Topics</a>
+      </nav>
+    </header>
+
+    <main class="page-shell">
+      <section class="hero-card" id="featured">
+        <div class="hero-copy">
+          <span class="badge">Structured Learning</span>
+          <h2>Build cleaner pages before the JavaScript plot twist begins.</h2>
+          <p>
+            This layout practices semantic sections, navigation, cards, spacing,
+            and responsive page structure.
+          </p>
+          <a class="primary-link" href="#latest">Read The Latest Posts</a>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="orb"></div>
+          <div class="orb small"></div>
+        </div>
+      </section>
+
+      <section class="content-grid" id="latest">
+        <section class="posts">
+          <article class="post-card featured-post">
+            <p class="post-tag">Featured Guide</p>
+            <h3>How to stop fighting your CSS layout</h3>
+            <p>
+              Learn how spacing, containers, and alignment rules work together so
+              your page looks intentional instead of accidental.
+            </p>
+          </article>
+
+          <article class="post-card">
+            <p class="post-tag">Layout</p>
+            <h3>When to use sections, articles, and asides</h3>
+            <p>Semantic tags make bigger pages easier to reason about later.</p>
+          </article>
+
+          <article class="post-card">
+            <p class="post-tag">Study</p>
+            <h3>Small projects beat big confusion</h3>
+            <p>
+              One focused page at a time is still part of the plan when learning
+              frontend well.
+            </p>
+          </article>
+        </section>
+
+        <aside class="sidebar" id="topics">
+          <section class="sidebar-card">
+            <h3>Popular Topics</h3>
+            <ul>
+              <li>Semantic layout</li>
+              <li>Reusable card sections</li>
+              <li>Responsive spacing</li>
+            </ul>
+          </section>
+
+          <section class="sidebar-card">
+            <h3>Writing Schedule</h3>
+            <p>Mon: HTML</p>
+            <p>Wed: CSS</p>
+            <p>Fri: Better structure</p>
+          </section>
+        </aside>
+      </section>
+    </main>
+  </body>
+</html>

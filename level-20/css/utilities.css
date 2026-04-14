@@ -1,0 +1,7 @@
+.stack-sm > * + * {
+  margin-top: 12px;
+}
+
+.muted-text {
+  color: var(--muted);
+}

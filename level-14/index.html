@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Level 14 | Product Listing</title>
+    <link rel="stylesheet" href="./css/style.css" />
+    <script src="./js/modules/products.js" defer></script>
+    <script src="./js/modules/ui.js" defer></script>
+    <script src="./js/main.js" defer></script>
+  </head>
+  <body>
+    <main class="page-shell">
+      <section class="panel">
+        <p class="eyebrow">Level 14 · Product Listing</p>
+        <h1>Soul Store Catalog</h1>
+        <p>Practice arrays of objects, filtering, sorting, search, and modular JS.</p>
+
+        <div class="toolbar">
+          <input id="search-input" type="search" placeholder="Search products" />
+          <select id="category-select">
+            <option value="all">All Categories</option>
+            <option value="keyboard">Keyboard</option>
+            <option value="monitor">Monitor</option>
+            <option value="audio">Audio</option>
+          </select>
+          <select id="sort-select">
+            <option value="default">Sort By</option>
+            <option value="low">Price: Low to High</option>
+            <option value="high">Price: High to Low</option>
+          </select>
+        </div>
+
+        <section id="product-grid" class="product-grid"></section>
+      </section>
+    </main>
+  </body>
+</html>

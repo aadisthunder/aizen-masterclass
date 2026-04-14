@@ -28,7 +28,7 @@ body {
 .form-shell {
   width: min(100%, 900px);
   display: grid;
-  gap: 20px;
+  gap: 20px; /* gap is a clean way to space stacked layout sections. */
 }
 
 .intro,
@@ -49,7 +49,7 @@ body {
 }
 
 .contact-form {
-  display: grid;
+  display: grid; /* Grid helps line up labels and fields in one simple flow. */
   gap: 12px;
 }
 
@@ -64,9 +64,9 @@ textarea {
   padding: 14px 16px;
   border: 1px solid var(--border);
   border-radius: 14px;
-  font: inherit;
+  font: inherit; /* Makes form controls use the same font as nearby text. */
   background: #fafcff;
-  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease; /* Smoothly animates focus and hover state changes. */
 }
 
 input:hover,
@@ -78,9 +78,9 @@ textarea:hover {
 input:focus,
 select:focus,
 textarea:focus {
-  outline: none;
+  outline: none; /* Removes the default outline so the custom focus style can be used. */
   border-color: var(--accent);
-  box-shadow: 0 0 0 4px var(--accent-soft);
+  box-shadow: 0 0 0 4px var(--accent-soft); /* Creates a soft focus ring around the field. */
 }
 
 button {
@@ -98,7 +98,7 @@ button {
 
 button:hover {
   background: #2748a0;
-  transform: translateY(-1px);
+  transform: translateY(-1px); /* Small movement makes the button feel interactive. */
 }
 
 button:active {
@@ -108,4 +108,3 @@ button:active {
 .intro p:last-child {
   color: var(--muted);
 }
-

@@ -1,0 +1,36 @@
+.app-shell {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  min-height: 100vh;
+}
+
+.sidebar {
+  padding: 24px;
+  background: var(--surface-strong);
+  color: #eef4fa;
+}
+
+.main-content {
+  padding: 24px;
+}
+
+.topbar,
+.stats-grid,
+.content-grid {
+  display: grid;
+  gap: 20px;
+}
+
+.topbar {
+  grid-template-columns: 1fr auto;
+  align-items: center;
+}
+
+.stats-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin: 24px 0;
+}
+
+.content-grid {
+  grid-template-columns: 1.3fr 1fr;
+}

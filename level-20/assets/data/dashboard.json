@@ -1,0 +1,17 @@
+{
+  "stats": [
+    { "label": "Active Projects", "value": "12" },
+    { "label": "Review Queue", "value": "5" },
+    { "label": "Deploy Status", "value": "Healthy" }
+  ],
+  "projects": [
+    { "name": "Landing Revamp", "status": "In Review" },
+    { "name": "Storefront Refresh", "status": "Design QA" },
+    { "name": "Dashboard Widgets", "status": "In Progress" }
+  ],
+  "reports": [
+    { "title": "UX Health", "summary": "Spacing and component alignment are improving." },
+    { "title": "Bug Trend", "summary": "Validation issues are down this week." },
+    { "title": "Delivery Pace", "summary": "Feature flow is steady and predictable." }
+  ]
+}

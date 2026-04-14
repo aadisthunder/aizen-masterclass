@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Level 19 | Cart</title>
+    <link rel="stylesheet" href="../css/style.css" />
+    <script type="module" src="../js/modules/cart-page.js"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <h1>Soul Store</h1>
+      <nav>
+        <a href="../index.html">Shop</a>
+        <a href="./cart.html">Cart</a>
+      </nav>
+    </header>
+
+    <main class="page-shell">
+      <section class="hero-card">
+        <p class="eyebrow">Cart</p>
+        <h2>Your selected items</h2>
+      </section>
+      <section id="cart-list" class="cart-list"></section>
+      <form id="checkout-form" class="checkout-form">
+        <input id="name-input" type="text" placeholder="Full name" />
+        <input id="email-input" type="email" placeholder="Email address" />
+        <button type="submit">Complete Checkout</button>
+        <p id="checkout-status"></p>
+      </form>
+    </main>
+  </body>
+</html>

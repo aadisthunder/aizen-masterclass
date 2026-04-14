@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Level 10 | To-Do List</title>
+    <link rel="stylesheet" href="./css/style.css" />
+    <script src="./js/storage.js" defer></script>
+    <script src="./js/main.js" defer></script>
+  </head>
+  <body>
+    <main class="page-shell">
+      <section class="panel">
+        <p class="eyebrow">Level 10 · To-Do List</p>
+        <h1>Daily Task Board</h1>
+        <p>Practice arrays, objects, form handling, DOM rendering, and storage.</p>
+
+        <form id="task-form" class="task-form">
+          <label for="task-input">New Task</label>
+          <input id="task-input" type="text" placeholder="Finish the layout review" />
+          <button type="submit">Add Task</button>
+        </form>
+
+        <div class="task-toolbar">
+          <p id="task-count">0 tasks</p>
+          <button id="clear-btn" type="button" class="ghost-button">Clear Completed</button>
+        </div>
+
+        <ul id="task-list" class="task-list"></ul>
+        <p id="empty-state" class="empty-state">No tasks yet. Start small and stay consistent.</p>
+      </section>
+    </main>
+  </body>
+</html>

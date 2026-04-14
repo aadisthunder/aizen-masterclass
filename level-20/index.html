@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Level 20 | Capstone Dashboard</title>
+    <link rel="stylesheet" href="./css/base.css" />
+    <link rel="stylesheet" href="./css/layout.css" />
+    <link rel="stylesheet" href="./css/components.css" />
+    <link rel="stylesheet" href="./css/utilities.css" />
+    <link rel="stylesheet" href="./css/responsive.css" />
+    <script type="module" src="./js/main.js"></script>
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <h1>Aizen Ops</h1>
+        <nav class="stack-sm">
+          <a href="./index.html">Dashboard</a>
+          <a href="./pages/projects.html">Projects</a>
+          <a href="./pages/reports.html">Reports</a>
+        </nav>
+      </aside>
+
+      <main class="main-content">
+        <header class="topbar card">
+          <div>
+            <p class="eyebrow">Level 20 · Vanilla Frontend Capstone</p>
+            <h2>Industrial-style dashboard structure without a framework.</h2>
+          </div>
+          <button id="refresh-btn" type="button">Refresh Data</button>
+        </header>
+
+        <section class="stats-grid" id="stats-grid"></section>
+        <section class="content-grid">
+          <article class="card">
+            <h3>Project Feed</h3>
+            <div id="project-feed" class="stack-sm"></div>
+          </article>
+          <article class="card">
+            <h3>Status Panel</h3>
+            <p id="status-text" class="muted-text">Loading dashboard data...</p>
+          </article>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>

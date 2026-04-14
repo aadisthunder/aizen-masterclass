@@ -1,0 +1,17 @@
+[
+  {
+    "title": "Why layout systems matter",
+    "summary": "Cleaner layouts come from structure, spacing, and repeatable decisions.",
+    "category": "CSS"
+  },
+  {
+    "title": "The real job of semantic HTML",
+    "summary": "Semantics make bigger projects easier to read and maintain.",
+    "category": "HTML"
+  },
+  {
+    "title": "Rendering UI from data",
+    "summary": "Dynamic interfaces get easier once content is treated like structured data.",
+    "category": "JavaScript"
+  }
+]
