@@ -5,7 +5,7 @@ This folder is only for Bleach image assets and theme planning.
 No existing project files were changed.
 
 ## Theme Goal
-- Keep roughly `30%` of visible UI copy Bleach-themed
+- Keep roughly `30%` of UI content Bleach-themed
 - Keep the other `70%` normal and beginner-friendly
 - Use Bleach references as flavor, not as the main teaching content
 - Prefer short labels, helper text, badges, empty states, and section names
@@ -17,7 +17,6 @@ No existing project files were changed.
 - `Rukia`: contact forms, welcome screens, beginner-friendly pages, helper text
 - `Byakuya`: premium cards, polished layouts, refined portfolio pages
 - `Hitsugaya`: clean dashboard widgets, stats cards, compact admin UI
-- `Yoruichi`: fast interactions, mobile-first sections, feature callouts
 - `Orihime`: support messages, success states, helpful onboarding copy
 - `Renji`: task boards, kanban columns, rough-work energy, project tracking
 
