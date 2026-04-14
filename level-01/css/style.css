@@ -1,0 +1,102 @@
+:root {
+  color-scheme: light; /* Tells the browser this page is designed for a light theme. */
+  --bg: #f4efe7; /* CSS variables store values so they can be reused easily. */
+  --card: #fffaf3;
+  --text: #1e1b18;
+  --muted: #6b625a;
+  --accent: #9d3c2f;
+  --accent-dark: #6f241b;
+  --border: #e4d5c3;
+}
+
+* {
+  box-sizing: border-box; /* Keeps padding and border inside the element's set width and height. */
+}
+
+body {
+  margin: 0; /* Removes the browser's default outer spacing. */
+  min-height: 100vh; /* Makes the body at least as tall as the full screen height. */
+  display: grid; /* Turns body into a grid container. */
+  place-items: center; /* Centers content horizontally and vertically in one line. */
+  padding: 24px; /* Adds inner space so content does not touch screen edges. */
+  font-family: "Trebuchet MS", "Segoe UI", sans-serif; /* Sets the text style for the whole page. */
+  background:
+    radial-gradient(circle at top, #fff7ea, transparent 30%),
+    linear-gradient(160deg, #f8f0e6, #ead9c7);
+  color: var(--text); /* Applies the main text color using a variable. */
+}
+
+.hero-card {
+  width: min(100%, 760px); /* Prevents the card from growing too wide on large screens. */
+  padding: 32px;
+  border: 1px solid var(--border); /* Adds a thin visible edge around the card. */
+  border-radius: 24px; /* Rounds the card corners. */
+  background: var(--card);
+  box-shadow: 0 20px 45px rgba(71, 45, 31, 0.12); /* Adds soft depth so the card stands out from the background. */
+}
+
+.eyebrow {
+  margin: 0 0 12px;
+  color: var(--accent);
+  font-size: 0.85rem; /* rem scales from the root font size, so text stays more consistent. */
+  font-weight: 700; /* Makes the text bold. */
+  letter-spacing: 0.12em; /* Adds spacing between letters for label-style text. */
+  text-transform: uppercase; /* Converts displayed text to capital letters. */
+}
+
+h1,
+h2 {
+  line-height: 1.1; /* Controls vertical space between lines of text. */
+}
+
+h1 {
+  margin: 0 0 16px;
+  font-size: clamp(2rem, 5vw, 3.6rem); /* clamp keeps text responsive with a safe minimum and maximum size. */
+}
+
+.description {
+  margin: 0 0 24px;
+  color: var(--muted);
+  font-size: 1.05rem;
+}
+
+.hero-image {
+  width: 100%; /* Makes the image fill the width of its parent container. */
+  height: 280px; /* Sets a fixed image height. */
+  object-fit: cover; /* Crops the image neatly without stretching it. */
+  border-radius: 18px;
+  display: block; /* Removes inline-image spacing behavior and behaves like a block element. */
+}
+
+.actions {
+  margin: 24px 0;
+}
+
+.button {
+  display: inline-block; /* Lets links keep inline flow while accepting box-model sizing. */
+  margin-right: 12px;
+  padding: 12px 18px;
+  border-radius: 999px; /* A large radius creates a pill-shaped button. */
+  text-decoration: none; /* Removes the default underline from links. */
+  font-weight: 700;
+}
+
+.primary {
+  background: var(--accent);
+  color: #fff;
+}
+
+.secondary {
+  border: 1px solid var(--border);
+  color: var(--text);
+}
+
+.topics {
+  padding-top: 8px;
+  border-top: 1px solid var(--border); /* Adds a divider line above the topics section. */
+}
+
+.topics ul {
+  padding-left: 20px; /* Creates room for the bullet markers. */
+  color: var(--muted);
+}

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Level 04 | Contact Form</title>
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <main class="form-shell">
+      <section class="intro">
+        <p class="eyebrow">Level 04 · Forms and States</p>
+        <h1>Join the Frontend Study Circle</h1>
+        <p>
+          Practice labels, inputs, buttons, and focus states with a clean contact
+          form layout.
+        </p>
+      </section>
+
+      <form class="contact-form">
+        <label for="name">Name</label>
+        <input id="name" name="name" type="text" placeholder="Enter your name" />
+
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" placeholder="you@example.com" />
+
+        <label for="topic">Favorite topic</label>
+        <select id="topic" name="topic">
+          <option>HTML structure</option>
+          <option>CSS layouts</option>
+          <option>Responsive design</option>
+        </select>
+
+        <label for="message">Why are you learning frontend?</label>
+        <textarea
+          id="message"
+          name="message"
+          rows="5"
+          placeholder="Tell us your study plan."
+        ></textarea>
+
+        <button type="submit">Send Message</button>
+      </form>
+    </main>
+  </body>
+</html>

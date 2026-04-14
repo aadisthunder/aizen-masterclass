@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Level 05 | Product Showcase</title>
+    <link rel="stylesheet" href="./css/style.css" />
+    <link rel="stylesheet" href="./css/responsive.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div>
+        <p class="eyebrow">Level 05 · Flexbox + Responsive Design</p>
+        <h1>Kyoka Keyboard Pro</h1>
+      </div>
+      <a class="outline-button" href="#features">See Features</a>
+    </header>
+
+    <main class="product-layout">
+      <section class="product-panel">
+        <div class="product-copy">
+          <span class="badge">Frontend Starter Gear</span>
+          <h2>One polished product page. Zero layout panic.</h2>
+          <p>
+            Practice flexbox, media queries, transitions, and hover effects with a
+            product showcase that feels more real than a plain demo box.
+          </p>
+
+          <div class="price-row">
+            <strong>$129</strong>
+            <span>Free shipping for students with a plan.</span>
+          </div>
+
+          <div class="actions">
+            <a class="solid-button" href="#buy">Buy Now</a>
+            <a class="text-link" href="#specs">View Specs</a>
+          </div>
+        </div>
+
+        <div class="product-visual" aria-hidden="true">
+          <div class="keyboard">
+            <div class="key wide"></div>
+            <div class="key"></div>
+            <div class="key"></div>
+            <div class="key"></div>
+            <div class="key"></div>
+            <div class="key wide"></div>
+            <div class="key"></div>
+            <div class="key"></div>
+            <div class="key"></div>
+            <div class="key"></div>
+            <div class="key wide"></div>
+            <div class="key space"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="feature-grid" id="features">
+        <article class="feature-card">
+          <h3>Flexible layout</h3>
+          <p>Cards rearrange cleanly across desktop, tablet, and mobile screens.</p>
+        </article>
+        <article class="feature-card">
+          <h3>Smooth states</h3>
+          <p>Buttons and cards respond with small hover transitions.</p>
+        </article>
+        <article class="feature-card" id="specs">
+          <h3>Simple structure</h3>
+          <p>HTML stays readable, so the CSS does not become part of an illusion.</p>
+        </article>
+      </section>
+    </main>
+  </body>
+</html>

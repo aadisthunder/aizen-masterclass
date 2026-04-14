@@ -1,0 +1,43 @@
+<!DOCTYPE html> <!-- Declares this file as an HTML5 document. -->
+<html lang="en"> <!-- Root HTML element. lang helps browsers and screen readers. -->
+  <head>
+    <!-- The head stores page metadata, not visible page content. -->
+    <meta charset="UTF-8" /> <!-- Supports common text characters correctly. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /> <!-- Makes the layout adapt properly on mobile screens. -->
+    <title>Level 01 | Hero Landing Card</title> <!-- Text shown in the browser tab. -->
+    <link rel="stylesheet" href="./css/style.css" /> <!-- Connects this HTML file to the external CSS file. -->
+  </head>
+  <body>
+    <!-- body contains everything visible on the page. -->
+    <main class="hero-card"> <!-- main holds the primary content of this page. -->
+      <p class="eyebrow">Level 01 · HTML + CSS Basics</p> <!-- A paragraph is regular text content. -->
+      <h1>Build sharp frontend skills, one clean page at a time.</h1> <!-- h1 is the main heading of the page. -->
+      <p class="description">
+        Start with the basics: structure, text, links, images, and simple styling.
+        The grand plan begins with one solid card.
+      </p>
+
+      <img
+        class="hero-image"
+        src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=80"
+        alt="Laptop and notebook on a desk"
+      /> <!-- src is the image address. alt describes the image for accessibility. -->
+
+      <div class="actions"> <!-- div groups related elements for layout and styling. -->
+        <a class="button primary" href="#topics">View Topics</a> <!-- a creates a link. href="#topics" jumps to the section with id="topics". -->
+        <a class="button secondary" href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content"
+          >Learn HTML</a
+        >
+      </div>
+
+      <section id="topics" class="topics"> <!-- section groups related content into a meaningful block. -->
+        <h2>What this level teaches</h2> <!-- h2 is a subheading under the main h1 heading. -->
+        <ul> <!-- ul is an unordered list, used for bullet points. -->
+          <li>HTML document structure</li> <!-- li is one list item inside the list. -->
+          <li>Headings, paragraphs, links, and images</li>
+          <li>Basic selectors, colors, and spacing</li>
+        </ul>
+      </section>
+    </main>
+  </body>
+</html>
