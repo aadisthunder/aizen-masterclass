@@ -6,14 +6,14 @@
     <title>Level 15 | Portfolio Site</title>
     <link rel="stylesheet" href="./css/base.css" />
     <link rel="stylesheet" href="./css/components.css" />
-    <link rel="stylesheet" href="./css/layout.css" />
+    <link rel="stylesheet" href="./css/layout.css" /> <!-- Splitting CSS by purpose becomes useful on larger projects. -->
     <script src="./js/main.js" defer></script>
   </head>
   <body>
     <header class="site-header container">
       <h1>Riku Sato</h1>
       <button id="menu-btn" class="menu-btn" type="button">Menu</button>
-      <nav id="site-nav" class="site-nav">
+      <nav id="site-nav" class="site-nav"> <!-- Shared navigation is reused across all portfolio pages. -->
         <a href="./index.html">Home</a>
         <a href="./pages/work.html">Work</a>
         <a href="./pages/contact.html">Contact</a>

@@ -5,19 +5,19 @@ const taskCount = document.querySelector("#task-count");
 const clearBtn = document.querySelector("#clear-btn");
 const emptyState = document.querySelector("#empty-state");
 
-let tasks = getStoredTasks();
+let tasks = getStoredTasks(); // The app starts by loading saved tasks instead of resetting every refresh.
 
 function renderTasks() {
-  taskList.innerHTML = "";
+  taskList.innerHTML = ""; // Clear old DOM content before drawing the latest state.
 
   tasks.forEach((task) => {
-    const item = document.createElement("li");
+    const item = document.createElement("li"); // createElement builds new DOM nodes with JavaScript.
     item.className = `task-item ${task.completed ? "completed" : ""}`;
 
     const checkbox = document.createElement("input");
     checkbox.type = "checkbox";
     checkbox.checked = task.completed;
-    checkbox.addEventListener("change", () => toggleTask(task.id));
+    checkbox.addEventListener("change", () => toggleTask(task.id)); // change fires when checkbox state updates.
 
     const text = document.createElement("p");
     text.textContent = task.title;
@@ -37,7 +37,7 @@ function renderTasks() {
 }
 
 function addTask(title) {
-  tasks.unshift({
+  tasks.unshift({ // unshift adds new items to the beginning of the array.
     id: crypto.randomUUID(),
     title,
     completed: false,
@@ -47,14 +47,14 @@ function addTask(title) {
 }
 
 function toggleTask(taskId) {
-  tasks = tasks.map((task) =>
+  tasks = tasks.map((task) => // map returns a new array after updating matching items.
     task.id === taskId ? { ...task, completed: !task.completed } : task
   );
   renderTasks();
 }
 
 function removeTask(taskId) {
-  tasks = tasks.filter((task) => task.id !== taskId);
+  tasks = tasks.filter((task) => task.id !== taskId); // filter removes items by keeping only the ones that pass the test.
   renderTasks();
 }
 

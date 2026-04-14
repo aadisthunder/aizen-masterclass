@@ -1,11 +1,12 @@
 /* Stack the product layout on smaller screens. */
 @media (max-width: 860px) {
+  /* Media queries apply styles only when the screen matches this size rule. */
   .site-header,
   .product-panel,
   .feature-grid,
   .actions,
   .price-row {
-    flex-direction: column;
+    flex-direction: column; /* Stack sections vertically on smaller screens. */
     align-items: flex-start;
   }
 
@@ -20,7 +21,7 @@
 
 @media (max-width: 520px) {
   body {
-    font-size: 15px;
+    font-size: 15px; /* Small text adjustments can improve mobile readability. */
   }
 
   .site-header,

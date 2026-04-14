@@ -15,7 +15,7 @@ checkoutForm.addEventListener("submit", (event) => {
   const name = nameInput.value.trim();
   const email = emailInput.value.trim();
 
-  if (!name || !email.includes("@")) {
+  if (!name || !email.includes("@")) { // Simple validation is enough here before learning fuller validation patterns.
     checkoutStatus.textContent = "Enter a valid name and email before checkout.";
     return;
   }

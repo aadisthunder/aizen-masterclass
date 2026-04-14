@@ -10,7 +10,7 @@ async function loadDashboard() {
   statusText20.textContent = "Loading dashboard data...";
 
   try {
-    const data = await loadDashboardData();
+    const data = await loadDashboardData(); // Keep async loading in one function so refresh uses the same flow.
     statsGrid.innerHTML = renderStats(data.stats);
     projectFeed.innerHTML = renderProjectFeed(data.projects);
     statusText20.textContent = "Dashboard synced successfully.";
@@ -19,6 +19,6 @@ async function loadDashboard() {
   }
 }
 
-refreshButton.addEventListener("click", loadDashboard);
+refreshButton.addEventListener("click", loadDashboard); // Reuse the same loader for both first paint and manual refresh.
 
 loadDashboard();

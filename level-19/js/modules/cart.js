@@ -11,12 +11,12 @@ export function saveCart(cart) {
 
 export function addToCart(product) {
   const cart = getCart();
-  const existingProduct = cart.find((item) => item.id === product.id);
+  const existingProduct = cart.find((item) => item.id === product.id); // find returns the first matching item or undefined.
 
   if (existingProduct) {
     existingProduct.quantity += 1;
   } else {
-    cart.push({ ...product, quantity: 1 });
+    cart.push({ ...product, quantity: 1 }); // Spread copies product fields while adding cart-specific data.
   }
 
   saveCart(cart);

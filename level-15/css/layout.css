@@ -10,7 +10,7 @@
 }
 
 .grid {
-  display: grid;
+  display: grid; /* A reusable layout class avoids rewriting the same structure many times. */
   gap: 20px;
 }
 
@@ -37,7 +37,7 @@
   }
 
   .site-nav.open {
-    display: grid;
+    display: grid; /* A modifier class can switch component behavior without duplicating markup. */
     gap: 12px;
   }
 

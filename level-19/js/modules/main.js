@@ -11,7 +11,7 @@ productGrid19.addEventListener("click", (event) => {
   const target = event.target;
   if (!(target instanceof HTMLButtonElement)) return;
 
-  const productId = Number(target.dataset.add);
+  const productId = Number(target.dataset.add); // dataset values arrive as strings, so Number helps with numeric comparisons.
   const product = products19.find((item) => item.id === productId);
   if (!product) return;
 

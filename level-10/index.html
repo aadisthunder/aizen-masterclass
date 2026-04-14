@@ -15,7 +15,7 @@
         <h1>Daily Task Board</h1>
         <p>Practice arrays, objects, form handling, DOM rendering, and storage.</p>
 
-        <form id="task-form" class="task-form">
+        <form id="task-form" class="task-form"> <!-- submit events are useful for handling user input in one place. -->
           <label for="task-input">New Task</label>
           <input id="task-input" type="text" placeholder="Finish the layout review" />
           <button type="submit">Add Task</button>
@@ -26,7 +26,7 @@
           <button id="clear-btn" type="button" class="ghost-button">Clear Completed</button>
         </div>
 
-        <ul id="task-list" class="task-list"></ul>
+        <ul id="task-list" class="task-list"></ul> <!-- JavaScript will render task items into this empty list. -->
         <p id="empty-state" class="empty-state">No tasks yet. Start small and stay consistent.</p>
       </section>
     </main>

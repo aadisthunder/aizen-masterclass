@@ -3,6 +3,6 @@ export async function loadDashboardData() {
     ? "../assets/data/dashboard.json"
     : "./assets/data/dashboard.json";
 
-  const response = await fetch(dataPath);
+  const response = await fetch(dataPath); // Loading JSON from a file is a simple way to simulate backend data.
   return response.json();
 }

@@ -49,7 +49,7 @@ body {
 
 .hero {
   display: grid;
-  grid-template-columns: 1.2fr 1fr;
+  grid-template-columns: 1.2fr 1fr; /* Uneven columns can guide attention toward the text side. */
   gap: 24px;
   padding: 32px;
   border: 1px solid var(--border);
@@ -91,7 +91,7 @@ body {
 
 .card-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr)); /* Shared card grids make multi-page sites feel consistent. */
   gap: 20px;
   margin-top: 24px;
 }

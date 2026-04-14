@@ -8,7 +8,7 @@ const notesGrid = document.querySelector("#notes-grid");
 let notes = loadNotes();
 
 function renderNotes() {
-  const filteredNotes = getFilteredNotes(
+  const filteredNotes = getFilteredNotes( // Keep filtering logic separate from rendering logic.
     notes,
     searchInput.value.trim(),
     filterSelect.value

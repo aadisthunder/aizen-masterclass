@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Level 12 | Weather Dashboard</title>
     <link rel="stylesheet" href="./css/style.css" />
-    <script src="./js/api.js" defer></script>
+    <script src="./js/api.js" defer></script> <!-- API code is split out so data fetching is easier to reuse or replace. -->
     <script src="./js/main.js" defer></script>
   </head>
   <body>
@@ -22,7 +22,7 @@
 
         <p id="status-text" class="status-text">Search for a city to load weather data.</p>
 
-        <section id="weather-card" class="weather-card" hidden>
+        <section id="weather-card" class="weather-card" hidden> <!-- hidden removes the section until there is real data to show. -->
           <h2 id="weather-city"></h2>
           <p id="weather-temp" class="temperature"></p>
           <p id="weather-wind"></p>

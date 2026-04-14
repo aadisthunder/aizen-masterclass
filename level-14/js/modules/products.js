@@ -1,4 +1,4 @@
-const products = [
+const products = [ // Arrays of objects are a common way to model app data in JavaScript.
   { id: 1, name: "Kyoka Keyboard", category: "keyboard", price: 129, description: "Compact mechanical keyboard for focused work." },
   { id: 2, name: "Soul Monitor", category: "monitor", price: 259, description: "27-inch display with clean colors and sharp text." },
   { id: 3, name: "Plan Headset", category: "audio", price: 89, description: "Simple over-ear headset for study sessions." },

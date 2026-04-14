@@ -1,5 +1,5 @@
 function createProfileCard(user) {
-  return `
+  return ` <!-- Template literals make it easier to build larger HTML strings. -->
     <article class="profile-card">
       <img src="${user.avatar_url}" alt="${user.login} avatar" />
       <div>

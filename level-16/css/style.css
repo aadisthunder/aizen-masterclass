@@ -9,6 +9,7 @@
 }
 
 body.dark {
+  /* Swapping custom properties is a clean way to build themes. */
   --bg: #101821;
   --surface: #16212a;
   --surface-strong: #0d141b;
@@ -30,7 +31,7 @@ body {
 
 .dashboard {
   display: grid;
-  grid-template-columns: 260px 1fr;
+  grid-template-columns: 260px 1fr; /* Dashboards often use a fixed sidebar with a flexible main area. */
   min-height: 100vh;
 }
 

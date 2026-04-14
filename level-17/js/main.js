@@ -21,11 +21,11 @@ taskForm17.addEventListener("submit", (event) => {
   refreshBoard();
 });
 
-board.addEventListener("click", (event) => {
+board.addEventListener("click", (event) => { // Event delegation handles many buttons through one listener.
   const target = event.target;
   if (!(target instanceof HTMLButtonElement)) return;
 
-  const moveId = target.dataset.move;
+  const moveId = target.dataset.move; // dataset reads values from data-* attributes as strings.
   const deleteId = target.dataset.delete;
 
   if (moveId) {

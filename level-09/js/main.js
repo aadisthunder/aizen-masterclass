@@ -9,10 +9,10 @@ const calculateBtn = document.querySelector("#calculate-btn");
 const tipAmount = document.querySelector("#tip-amount");
 const totalAmount = document.querySelector("#total-amount");
 
-let count = 0;
+let count = 0; // let is used because this value changes over time.
 
 function updateCounter() {
-  countValue.textContent = count;
+  countValue.textContent = count; // textContent safely replaces visible text inside the element.
 
   if (count > 0) {
     countMessage.textContent = "The plan is moving forward.";
@@ -43,7 +43,7 @@ increaseBtn.addEventListener("click", () => {
 });
 
 calculateBtn.addEventListener("click", () => {
-  const bill = Number(billInput.value);
+  const bill = Number(billInput.value); // Input values are strings, so Number converts them for math.
   const tipPercent = Number(tipInput.value);
 
   if (bill <= 0 || tipPercent < 0) {
@@ -52,7 +52,7 @@ calculateBtn.addEventListener("click", () => {
     return;
   }
 
-  const tip = bill * (tipPercent / 100);
+  const tip = bill * (tipPercent / 100); // Break the calculation into steps so it stays readable.
   const total = bill + tip;
 
   tipAmount.textContent = formatCurrency(tip);

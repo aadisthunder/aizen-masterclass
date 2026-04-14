@@ -6,7 +6,7 @@
     <title>Level 11 | Notes App</title>
     <link rel="stylesheet" href="./css/style.css" />
     <script src="./js/modules/storage.js" defer></script>
-    <script src="./js/modules/state.js" defer></script>
+    <script src="./js/modules/state.js" defer></script> <!-- Splitting logic into files keeps bigger apps easier to maintain. -->
     <script src="./js/main.js" defer></script>
   </head>
   <body>
@@ -22,7 +22,7 @@
           <button type="submit">Save Note</button>
         </form>
 
-        <div class="toolbar">
+        <div class="toolbar"> <!-- Search and filter controls usually live near the data they affect. -->
           <input id="search-input" type="search" placeholder="Search notes" />
           <select id="filter-select">
             <option value="all">All Notes</option>

@@ -9,11 +9,11 @@ const weatherTime = document.querySelector("#weather-time");
 
 async function showWeather(city) {
   statusText.textContent = "Consulting the forecast...";
-  weatherCard.hidden = true;
+  weatherCard.hidden = true; // Hide stale content while a new request is loading.
 
   try {
     const location = await fetchCoordinates(city);
-    if (!location) throw new Error("City not found");
+    if (!location) throw new Error("City not found"); // throw moves control to the catch block.
 
     const weather = await fetchWeather(location.latitude, location.longitude);
     const current = weather.current;
@@ -24,7 +24,7 @@ async function showWeather(city) {
     weatherTime.textContent = `Updated at: ${current.time}`;
     weatherCard.hidden = false;
     statusText.textContent = "Weather loaded successfully.";
-  } catch (error) {
+  } catch (error) { // catch is where user-friendly error states are handled.
     statusText.textContent =
       "Could not load weather data. Even a perfect plan needs error handling.";
   }

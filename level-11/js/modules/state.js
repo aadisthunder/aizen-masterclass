@@ -1,5 +1,5 @@
 function createNote(title, body) {
-  return {
+  return { // A helper function gives every note the same shape.
     id: crypto.randomUUID(),
     title,
     body,
@@ -10,7 +10,7 @@ function createNote(title, body) {
 function getFilteredNotes(notes, query, filter) {
   return notes
     .filter((note) => {
-      const searchText = `${note.title} ${note.body}`.toLowerCase();
+      const searchText = `${note.title} ${note.body}`.toLowerCase(); // Combine fields so one search box can scan both.
       return searchText.includes(query.toLowerCase());
     })
     .filter((note) => {

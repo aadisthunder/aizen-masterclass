@@ -7,7 +7,7 @@ function renderBoard(tasks) {
 
   tasks.forEach((task) => columns[task.column].push(task));
 
-  return Object.entries(columns)
+  return Object.entries(columns) // Object.entries lets us loop through keys and values together.
     .map(([columnKey, columnTasks]) => {
       const titleMap = {
         todo: "To Do",
@@ -25,7 +25,7 @@ function renderBoard(tasks) {
                   <p>${task.title}</p>
                   <div class="task-actions">
                     <button type="button" data-move="${task.id}">Move</button>
-                    <button type="button" data-delete="${task.id}">Delete</button>
+                    <button type="button" data-delete="${task.id}">Delete</button> <!-- data-* attributes pass small custom values into the DOM. -->
                   </div>
                 </article>
               `

@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Level 09 | Counter and Tip Calculator</title>
     <link rel="stylesheet" href="./css/style.css" />
-    <script src="./js/main.js" defer></script>
+    <script src="./js/main.js" defer></script> <!-- defer waits for HTML parsing before the script runs. -->
   </head>
   <body>
     <main class="page-shell">
@@ -16,7 +16,7 @@
 
         <div class="counter-box">
           <p class="label">Current Count</p>
-          <h2 id="count-value">0</h2>
+          <h2 id="count-value">0</h2> <!-- id gives JavaScript one exact element to target. -->
           <div class="button-row">
             <button id="decrease-btn" type="button">-1</button>
             <button id="reset-btn" type="button">Reset</button>

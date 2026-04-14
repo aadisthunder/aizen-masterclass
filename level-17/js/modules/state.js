@@ -3,7 +3,7 @@ function createBoardTask(title, column) {
 }
 
 function moveBoardTask(tasks, taskId) {
-  const order = ["todo", "doing", "done"];
+  const order = ["todo", "doing", "done"]; // A simple array can define workflow order for the board.
 
   return tasks.map((task) => {
     if (task.id !== taskId) return task;

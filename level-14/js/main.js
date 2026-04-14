@@ -4,7 +4,7 @@ const categorySelect = document.querySelector("#category-select");
 const sortSelect = document.querySelector("#sort-select");
 
 function getVisibleProducts() {
-  let filteredProducts = [...products];
+  let filteredProducts = [...products]; // Spread copies the array so sorting does not mutate the original data.
 
   if (categorySelect.value !== "all") {
     filteredProducts = filteredProducts.filter(
@@ -20,7 +20,7 @@ function getVisibleProducts() {
   }
 
   if (sortSelect.value === "low") {
-    filteredProducts.sort((a, b) => a.price - b.price);
+    filteredProducts.sort((a, b) => a.price - b.price); // sort compares two items at a time.
   }
 
   if (sortSelect.value === "high") {
